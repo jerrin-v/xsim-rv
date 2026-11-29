@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 30 Nov 2026, 1:21:07 AM UAE<br><sub>Sun 29 Nov 2026, 9:21:07 PM UTC</sub> | Public notes: shorter; the details stay in the sealed app | v1.1.37 | [`e48528b`](https://github.com/jerrin-v/xsim-rv/commit/e48528b41f8f17fa78d14fee32532094a8486bd1) |
 | Mon 30 Nov 2026, 1:03:30 AM UAE<br><sub>Sun 29 Nov 2026, 9:03:30 PM UTC</sub> | the website's page carries the app sealed; it opens only after a real sign-in | v1.1.37 | [`f1da9ab`](https://github.com/jerrin-v/xsim-rv/commit/f1da9ab5280e9aa804336f2f39dbe200b51c7bb8) |
 | Sun 29 Nov 2026, 11:34:58 PM UAE<br><sub>Sun 29 Nov 2026, 7:34:58 PM UTC</sub> | bottom sheets, one-line tabs and tighter padding on phones; Cloud files full height with an empty screen; 16 px lines for 14 px text | v1.1.36 | [`e8d9847`](https://github.com/jerrin-v/xsim-rv/commit/e8d9847466a48e8d679ad39d6a85740f56a61c93) |
-| Sun 29 Nov 2026, 3:36:52 PM UAE<br><sub>Sun 29 Nov 2026, 11:36:52 AM UTC</sub> | phone top bar and simulation head as X-Jobs; black for chosen chips and tabs; Barlow 400-600 only; Trash | v1.1.32 | [`3f88a33`](https://github.com/jerrin-v/xsim-rv/commit/3f88a33ae49c86234f9e83938c0ba19a809b6889) |
 <!-- latest-updates:end -->
 
 ## Open it
