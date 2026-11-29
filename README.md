@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 29 Nov 2026, 3:36:52 PM UAE<br><sub>Sun 29 Nov 2026, 11:36:52 AM UTC</sub> | phone top bar and simulation head as X-Jobs; black for chosen chips and tabs; Barlow 400-600 only; Trash | v1.1.32 | [`3f88a33`](https://github.com/jerrin-v/xsim-rv/commit/3f88a33ae49c86234f9e83938c0ba19a809b6889) |
 | Sun 29 Nov 2026, 10:44:48 AM UAE<br><sub>Sun 29 Nov 2026, 6:44:48 AM UTC</sub> | file browser - Trash, stars, drag and drop, folder tree, ⋮ menus; three.js r187 built in; app CSS cleaned; audit fixes | v1.1.29 | [`3dcf4e5`](https://github.com/jerrin-v/xsim-rv/commit/3dcf4e576023d221d2959928fe6deddf748aa353) |
 | Sat 28 Nov 2026, 6:35:56 PM UAE<br><sub>Sat 28 Nov 2026, 2:35:56 PM UTC</sub> | Profile Update buttons, Sign out box, no guest card, green tags, notification text, PDF logo, Recent files first, real legend range | v1.1.22 | [`7627209`](https://github.com/jerrin-v/xsim-rv/commit/7627209cbadfcdaee6314f940c7eb770ff1026aa) |
-| Sat 28 Nov 2026, 4:36:12 PM UAE<br><sub>Sat 28 Nov 2026, 12:36:12 PM UTC</sub> | sign-in slides back, pill switches, Settings foot, green connection state, reworked file rows, even text sizes | v1.1.20 | [`6ae601c`](https://github.com/jerrin-v/xsim-rv/commit/6ae601caba389e28bfaea01a5a8ed98b26713f3c) |
 <!-- latest-updates:end -->
 
 ## Open it
