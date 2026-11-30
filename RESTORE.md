@@ -12,9 +12,10 @@ age -d -i /path/to/private-key.txt backup/xsim-rv.tar.gz.age | tar -xz -C xsim-r
 cd xsim-rv && python3 -m http.server 8000
 ```
 
-Then visit `localhost:8000`, or open `xsim-rv/index.html` straight from the folder. The page needs a connection while it
-opens, because the 3D engine (three.js) and the Inter font load from public CDNs. Outside claude.ai the Claude features are
-hidden and files save as normal downloads. Never commit the opened files back into this repo.
+Then visit `localhost:8000`, or open `xsim-rv/index.html` straight from the folder. The page needs nothing from the internet:
+the 3D engine (three.js) and the Barlow font are built into it. Or start the compute server, which also serves the app:
+`node xsim-rv-server.js` (Node.js), then visit `localhost:8787`. Outside claude.ai the Claude features are hidden and files
+save as normal downloads. Never commit the opened files back into this repo.
 
 ## 2. Publish it as a website again
 
