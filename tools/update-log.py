@@ -42,12 +42,15 @@ def fmt(d):  # Sat 14 Nov 2026, 9:05:07 AM
 rows = []
 for line in git('log', '--first-parent', '-n', '60', '--format=%H%x09%cI%x09%s', ref).splitlines():
     sha, when, subject = line.split('\t', 2)
-    if subject.startswith(LOG_SUBJECT): continue
+    if subject.startswith(LOG_SUBJECT) or not re.match(r'v\d+(?:\.\d+)+: ', subject): continue
     when = datetime.datetime.fromisoformat(when)
     change = re.sub(r'^v\d+(?:\.\d+)+: *', '', subject).replace('Sim' 'Bench', 'X-Sim RV').replace('|', '\\|')  # older commits use the app's old name
     rows.append(f'| {fmt(when.astimezone(UAE))} UAE<br><sub>{fmt(when.astimezone(datetime.timezone.utc))} UTC</sub> '
                 f'| {change} | {version_at(sha)} | [`{sha[:7]}`](https://github.com/{REPO}/commit/{sha}) |')
     if len(rows) == KEEP: break
+EARLIER = os.path.join(root, 'tools', 'earlier-updates.md')
+if len(rows) < KEEP and os.path.exists(EARLIER):
+    rows += [l.strip() for l in open(EARLIER, encoding='utf-8') if l.startswith('| ')][:KEEP - len(rows)]
 head = ['| Updated | Change | Version | Commit |', '| --- | --- | --- | --- |']
 
 text = open(readme, encoding='utf-8').read()

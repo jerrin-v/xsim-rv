@@ -12,6 +12,8 @@ The last 3 updates pushed here, newest first.
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
 | Sat 12 Dec 2026, 11:02:26 AM UAE<br><sub>Sat 12 Dec 2026, 7:02:26 AM UTC</sub> | start fresh in a new repository (older history kept in the backup) | v1.1.53 | [`9b6f4c7`](https://github.com/jerrin-v/xsim-rv/commit/9b6f4c783300ea4bffd567d8d8166ad30f2222ec) |
+| Mon 07 Dec 2026, 4:40:08 PM UAE<br><sub>Mon 07 Dec 2026, 12:40:08 PM UTC</sub> | one Save window for every save, cloud first with a button to save to the computer; bolder popup icons | v1.1.52 | `9c7afd2` (old repo) |
+| Mon 07 Dec 2026, 3:59:45 PM UAE<br><sub>Mon 07 Dec 2026, 11:59:45 AM UTC</sub> | one standard design for all popups, negative actions in red; start page spacing, collapsed side bar and popup button fixes | v1.1.50 | `bc7077d` (old repo) |
 <!-- latest-updates:end -->
 
 ## Open it
