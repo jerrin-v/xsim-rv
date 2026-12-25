@@ -1,0 +1,12 @@
+# The app is kept here only sealed (backup/). Its opened files and any key file never are.
+/index.html
+/xsim-rv-server.js
+/src/
+/tests/
+/build.py
+/package.json
+/docs/*
+*key*.txt
+node_modules/
+__pycache__/
+.DS_Store
