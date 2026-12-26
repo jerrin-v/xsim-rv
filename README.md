@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 26 Dec 2026, 5:31:37 PM UAE<br><sub>Sat 26 Dec 2026, 1:31:37 PM UTC</sub> | one-line header on desktop and tablet, all messages at the bottom centre | v1.1.69 | [`dbe3864`](https://github.com/jerrin-v/xsim-rv/commit/dbe386428dd1ee18705a15976aa98c4b46de42f1) |
 | Sat 26 Dec 2026, 10:24:40 AM UAE<br><sub>Sat 26 Dec 2026, 6:24:40 AM UTC</sub> | loading card stays 5 seconds, also after sign-in; no empty space in the sign-in fields | v1.1.68 | [`129c975`](https://github.com/jerrin-v/xsim-rv/commit/129c975adbe8830abd4b4be2f0665a3ceb6367d9) |
 | Sat 26 Dec 2026, 10:10:58 AM UAE<br><sub>Sat 26 Dec 2026, 6:10:58 AM UTC</sub> | new loading card with steps, the same as X-Jobs but fast | v1.1.66 | [`7518798`](https://github.com/jerrin-v/xsim-rv/commit/75187984539ca4dde6765b9dfe5d514653ab8dbe) |
-| Fri 25 Dec 2026, 7:14:53 PM UAE<br><sub>Fri 25 Dec 2026, 3:14:53 PM UTC</sub> | folded side bar with a round search button and no empty sections | v1.1.65 | [`e6bd56c`](https://github.com/jerrin-v/xsim-rv/commit/e6bd56c388d292accc231ad833df0eeb0b9f3b47) |
 <!-- latest-updates:end -->
 
 ## Open it
