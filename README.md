@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Sat 26 Dec 2026, 10:10:58 AM UAE<br><sub>Sat 26 Dec 2026, 6:10:58 AM UTC</sub> | new loading card with steps, the same as X-Jobs but fast | v1.1.66 | [`3af3346`](https://github.com/jerrin-v/xsim-rv/commit/3af334646dc3318b477a63350b18575309031763) |
-| Fri 25 Dec 2026, 7:14:53 PM UAE<br><sub>Fri 25 Dec 2026, 3:14:53 PM UTC</sub> | folded side bar with a round search button and no empty sections | v1.1.65 | [`6e12a9a`](https://github.com/jerrin-v/xsim-rv/commit/6e12a9addcfb49fc46f1dfde641cd5d754d0e4ae) |
-| Fri 25 Dec 2026, 11:36:46 AM UAE<br><sub>Fri 25 Dec 2026, 7:36:46 AM UTC</sub> | phones have one UI size; tablet and desktop keep Default and Compact | v1.1.63 | [`ccd74b4`](https://github.com/jerrin-v/xsim-rv/commit/ccd74b475d090ad2e2adf7ea579dddb691c8ee9a) |
+| Sat 26 Dec 2026, 10:24:40 AM UAE<br><sub>Sat 26 Dec 2026, 6:24:40 AM UTC</sub> | loading card stays 5 seconds, also after sign-in; no empty space in the sign-in fields | v1.1.68 | [`129c975`](https://github.com/jerrin-v/xsim-rv/commit/129c975adbe8830abd4b4be2f0665a3ceb6367d9) |
+| Sat 26 Dec 2026, 10:10:58 AM UAE<br><sub>Sat 26 Dec 2026, 6:10:58 AM UTC</sub> | new loading card with steps, the same as X-Jobs but fast | v1.1.66 | [`7518798`](https://github.com/jerrin-v/xsim-rv/commit/75187984539ca4dde6765b9dfe5d514653ab8dbe) |
+| Fri 25 Dec 2026, 7:14:53 PM UAE<br><sub>Fri 25 Dec 2026, 3:14:53 PM UTC</sub> | folded side bar with a round search button and no empty sections | v1.1.65 | [`e6bd56c`](https://github.com/jerrin-v/xsim-rv/commit/e6bd56c388d292accc231ad833df0eeb0b9f3b47) |
 <!-- latest-updates:end -->
 
 ## Open it
