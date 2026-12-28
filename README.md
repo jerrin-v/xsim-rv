@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 1:23:25 PM UAE<br><sub>Mon 28 Dec 2026, 9:23:25 AM UTC</sub> | Portfolio colours in both themes, padding and overflow fixes on all devices, sharp cuts instead of fades, new Unsaved work tile | v1.1.83 | [`aeaed09`](https://github.com/jerrin-v/xsim-rv/commit/aeaed09be675411c8ccf51e8662b0680c782932b) |
 | Mon 28 Dec 2026, 10:03:10 AM UAE<br><sub>Mon 28 Dec 2026, 6:03:10 AM UTC</sub> | one height for buttons, fields and tab switches on every device | v1.1.76 | [`9a82966`](https://github.com/jerrin-v/xsim-rv/commit/9a82966fcb4fb565c325434815e219136ba2409e) |
 | Sun 27 Dec 2026, 10:48:36 AM UAE<br><sub>Sun 27 Dec 2026, 6:48:36 AM UTC</sub> | black icons in the light popups | v1.1.75 | [`8c7f81e`](https://github.com/jerrin-v/xsim-rv/commit/8c7f81e9a25b3eb39c97af9f0b5d9eaded9a3a07) |
-| Sun 27 Dec 2026, 10:45:17 AM UAE<br><sub>Sun 27 Dec 2026, 6:45:17 AM UTC</sub> | new files open on the list of simulations, smaller phone headings, round icon buttons, clearer popups | v1.1.74 | `8a5f7da` |
 <!-- latest-updates:end -->
 
 ## Open it
